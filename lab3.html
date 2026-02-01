@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family - Lab 3 Final</title>
+    <style>
+        /* === CSS STYLES === */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Georgia', serif;
+            height: 100vh; /* Forces full screen height */
+            display: flex;
+            flex-direction: column;
+            overflow: hidden; /* Prevents double scrolling */
+        }
+
+        /* Header */
+        header {
+            background-color: #4a3b32; /* Warm brown */
+            color: white;
+            padding: 15px 20px;
+            flex-shrink: 0;
+        }
+
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: #f0e6d2; text-decoration: none; margin: 0 10px; font-size: 14px; font-weight: bold; }
+        nav a:hover { color: white; text-decoration: underline; }
+
+        /* Main Container */
+        .main-container {
+            display: flex;
+            flex: 1; /* Fills remaining space */
+            height: 100%;
+            overflow: hidden;
+        }
+
+        /* Left Column */
+        .left-column { width: 30%; background-color: #222; }
+        .left-column img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+        /* Right Column */
+        .right-column { width: 70%; display: flex; flex-direction: column; }
+
+        /* Top Images */
+        .top-images { height: 250px; display: flex; flex-shrink: 0; }
+        .top-images img { width: 50%; height: 100%; object-fit: cover; display: block; }
+
+        /* Text Content */
+        .text-content {
+            background-color: #8c7b70; /* Warm Taupe */
+            color: #f9f9f9;
+            padding: 30px;
+            font-size: 14px;
+            line-height: 1.8;
+            text-align: justify;
+            flex: 1; /* Stretches to fill space */
+            overflow-y: auto; /* Adds scrollbar only to text area */
+            border-top: 3px solid #d4c5b0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #3e3229;
+            color: #ccc;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+            </div>
+            <div class="nav-auth">
+                <a href="#">Login</a>
+                <a href="#">Sign up</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        
+        <div class="left-column">
+            <img src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?q=80&w=800&auto=format&fit=crop" alt="Family Portrait">
+        </div>
+
+        <div class="right-column">
+            
+            <div class="top-images">
+                <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?q=80&w=800&auto=format&fit=crop" alt="Kids Playing">
+                <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=800&auto=format&fit=crop" alt="Family Dinner">
+            </div>
+
+            <div class="text-content">
+                <h3>The Heart of the Home</h3>
+                <br>
+                <p>
+                    Family is often described as the compass that guides us. It is the inspiration to reach great heights, and our comfort when we occasionally falter. 
+                    More than just a group of people who share the same last name or DNA, a true family is built on a foundation of commitment, love, and unwavering support. 
+                    Whether it is the family we are born into or the family we choose for ourselves, these bonds are the strongest forces in our lives.
+                    <br><br>
+                    In today's fast-paced world, finding time to connect can be a challenge. Yet, it is in the small moments—a shared meal, a walk in the park, or a quiet evening at home—that the deepest memories are made. 
+                    These traditions, passed down from generation to generation, become the threads that weave our stories together. They remind us of where we come from and help ground us as we navigate the future.
+                    <br><br>
+                    As we grow older, the roles within a family may shift, but the underlying connection remains. Parents who once cared for children may eventually need care themselves; siblings who fought over toys become lifelong confidants. 
+                    Cherishing these relationships requires patience and forgiveness, but the reward is a lifetime of belonging. In the end, family is not just an important thing; to many of us, it is everything.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 The Family Archive. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
